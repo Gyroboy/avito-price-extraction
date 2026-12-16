@@ -1,0 +1,21 @@
+# Datasets, archives, and generated submissions (keep chats out of repo)
+data/
+*.csv
+*.zip
+
+# Model caches, checkpoints, OOF artifacts, and experimental GPU draft
+hf_cache/
+checkpoints/
+oof/
+train_gpu.py
+
+# Python / IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
